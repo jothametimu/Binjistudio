@@ -190,7 +190,7 @@ padding: 0;
   font-size: clamp(76px, 13vw, 190px);
   line-height: .79;
   letter-spacing: -.085em;
-  margin: 0 0 34px;
+  margin: 0 0 0px;
   font-weight: 700;
   z-index: 999;
 }
@@ -207,12 +207,12 @@ padding: 0;
 .hero-statement {
    position: relative;
   z-index: 21;                    /* keeps text above the header's blur */
-  max-width: 545px;
-  margin: 0;
-  font-size: 46px;
-  line-height: 44px;
+  max-width: 105px;
+  margin: 0 0 0 29px;                  /* nudges the text left to line up with the logo */
+  font-size: 30px;
+  line-height: 24px;
   letter-spacing: -.03em;
-  font-weight: 700;
+  font-weight: 500;
   color: var(--Bblack);
 }
 
@@ -1063,16 +1063,20 @@ html:has(dialog[open]) {
     grid-template-columns: 1fr;
   }
 
-  .hero {
-    padding-top: 80px;
-  }
+  
+
   .hero-copy { margin-left: 0; }
+
   .hero-statement {
-    max-width: none;
-    font-size: 46px;
-    line-height: 44px;
-    z-index: 0;
-    color: var(--muted);
+  position: relative;
+  z-index: 21;                    /* keeps text above the header's blur */
+  max-width: 105px;
+  margin: 0 0 0 30px;                  /* nudges the text left to line up with the logo */
+  font-size: 30px;
+  line-height: 24px;
+  letter-spacing: -.03em;
+  font-weight: 500;
+  color: var(--Bblack);
   }
 
   .hero-visual { min-height: 54vh; }
@@ -1113,9 +1117,6 @@ html:has(dialog[open]) {
 
 
 @media (max-width: 600px) {
-  .hero { font-size: 22vw; }
-  .hero { min-height: auto; padding-top: 80px; }
-  .hero-visual { min-height: 48vh; }
 
   .work-card,
   .work-wide,
