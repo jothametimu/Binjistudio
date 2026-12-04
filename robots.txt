@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
+
 Sitemap: https://binjistudio.pages.dev/sitemap.xml
 
 User-agent: OAI-SearchBot
