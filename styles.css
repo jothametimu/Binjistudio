@@ -554,7 +554,6 @@ padding: 0;
   min-height: 68vh;
   position: relative;
   overflow: hidden;
-  background: #171717;
   display: grid;
   place-items: center;
   border: 1px solid rgba(255, 255, 255, .14);
@@ -579,36 +578,11 @@ padding: 0;
   display: block;
 }
 
-.feature-visual.has-media span,
-.feature-visual.has-media .scanline {
-  display: none;
-}
-
-.scanline {
-  position: absolute;
-  width: 120%;
-  height: 1px;
-  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, .7), transparent);
-  animation: scanline 5s ease-in-out infinite;
-  opacity: .45;
-}
 
 .feature-copy p {
   max-width: 600px;
   margin: 0 0 48px;
 }
-
-.tool-list {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-}
-
-.tool-list span {
-  border: 1px solid rgba(255, 255, 255, .2);
-  padding: 9px 11px;
-}
-
 
 /* ============================================================
    9. ABOUT SECTION
